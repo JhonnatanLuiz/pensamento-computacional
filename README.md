@@ -685,3 +685,5 @@ Este projeto demonstra conhecimento em:
 ---
 
 **🚀 Desenvolvido com dedicação para o aprendizado de Pensamento Computacional!**
+#   r e v e r t   t e s t  
+ 
